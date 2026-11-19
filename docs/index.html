@@ -25,7 +25,10 @@ body{margin:0;background:#fff;font-family:'Inter',system-ui,sans-serif;color:#3D
 a{color:#1F3E6E;text-decoration:none}
 a:hover{color:#27842F}
 @keyframes cbgmPartnerScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion:reduce){[data-partner-track]{animation:none!important}}
+@keyframes cbgmLivePulse{0%{box-shadow:0 0 0 0 rgba(127,209,140,.75)}70%{box-shadow:0 0 0 9px rgba(127,209,140,0)}100%{box-shadow:0 0 0 0 rgba(127,209,140,0)}}
+@keyframes cbgmShimmer{from{transform:translateX(-100%)}to{transform:translateX(250%)}}
+@keyframes cbgmNudge{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}
+@media (prefers-reduced-motion:reduce){[data-partner-track],[data-anim]{animation:none!important}}
 </style>
 <script src="responsive.js"></script>
 </helmet>
@@ -33,6 +36,16 @@ a:hover{color:#27842F}
 <div style="background:#fff">
 
 <a href="#main-content" style="position:absolute;left:-9999px;top:0;z-index:100;background:#0B1B33;color:#fff;font:400 14px/1 'Inter',sans-serif;padding:14px 20px;border-radius:0 0 4px 0;border-right:1px solid rgba(255,255,255,.2);border-bottom:1px solid rgba(255,255,255,.2)" style-focus="left:0">Skip to main content</a>
+<a href="press.html#bsl-pilot" aria-label="Now live: first trades on CBGM. Ghana Treasury Bills now trading on CBGM with Bullion Securities. Read the press release" style="display:block;position:relative;overflow:hidden;background:linear-gradient(90deg,#0B1B33 0%,#1F3E6E 45%,#1B6B2E 100%);color:#fff;border-bottom:1px solid rgba(127,209,140,.35)" style-hover="color:#fff;filter:brightness(1.12)">
+  <span aria-hidden="true" data-anim="" style="position:absolute;top:0;bottom:0;left:0;width:40%;background:linear-gradient(100deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.13) 50%,rgba(255,255,255,0) 100%);animation:cbgmShimmer 4.5s ease-in-out infinite;pointer-events:none"></span>
+  <span style="position:relative;max-width:1240px;margin:0 auto;padding:15px 40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 18px;text-align:center">
+    <span style="display:inline-flex;align-items:center;gap:9px;font:600 10.5px/1 'Inter',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#0B1B33;background:#7FD18C;border-radius:999px;padding:6px 12px 6px 10px;white-space:nowrap">
+      <span aria-hidden="true" data-anim="" style="width:8px;height:8px;border-radius:50%;background:#0B1B33;animation:cbgmLivePulse 1.8s ease-out infinite"></span>Now live
+    </span>
+    <span style="font:500 15px/1.4 'Montserrat',sans-serif;letter-spacing:-.01em;color:#fff">First trades on CBGM: <span style="color:#7FD18C">Ghana Treasury Bills</span> now trading with Bullion Securities</span>
+    <span style="display:inline-flex;align-items:center;gap:8px;font:500 13.5px/1 'Inter',sans-serif;color:#0B1B33;background:#fff;border-radius:4px;padding:9px 14px;white-space:nowrap">Read the press release <span aria-hidden="true" data-anim="" style="display:inline-block;animation:cbgmNudge 1.6s ease-in-out infinite">→</span></span>
+  </span>
+</a>
 <div role="banner" style="position:sticky;top:0;z-index:30;background:rgba(11,27,51,.96);border-bottom:1px solid rgba(255,255,255,.13)">
   <div style="max-width:1240px;margin:0 auto;padding:0 40px;display:flex;align-items:center;gap:40px;height:88px">
     <a href="#" style="display:block"><img src="assets/logo-horizontal-white.png" alt="ClearBid Global Markets" style="height:54px;width:auto;display:block"></a>
@@ -378,6 +391,12 @@ a:hover{color:#27842F}
     <a href="press.html" style="font:300 13.5px/1 'Inter',sans-serif;color:#1F3E6E;border-bottom:1px solid #38B34B;padding-bottom:4px;white-space:nowrap" style-hover="color:#27842F">All press releases</a>
   </div>
   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:26px">
+    <a data-reveal="" href="press.html#bsl-pilot" style="border:1px solid #DDE4EC;border-radius:10px;padding:30px 28px 32px;display:block" style-hover="border-color:#38B34B;color:#1F3E6E">
+      <div style="font:300 11px/1 'Inter',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#6B6F79;margin-bottom:18px">November 19, 2026</div>
+      <h3 style="font:500 19px/1.32 'Montserrat',sans-serif;color:#1F3E6E;margin:0 0 14px">CBGM and Bullion Securities Launch Pilot for Secondary Trading of Ghana Treasury Bills</h3>
+      <p style="font:300 13.5px/1.65 'Inter',sans-serif;color:#5E6169;margin:0 0 20px">The global launch of CBGM’s digital infrastructure in a live market, bringing screen-based price transparency to Ghana Treasury Bills.</p>
+      <span style="font:300 12.5px/1 'Inter',sans-serif;color:#27842F">Read the release</span>
+    </a>
     <a data-reveal="" href="press.html#hestia" style="border:1px solid #DDE4EC;border-radius:10px;padding:30px 28px 32px;display:block" style-hover="border-color:#38B34B;color:#1F3E6E">
       <div style="font:300 11px/1 'Inter',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#6B6F79;margin-bottom:18px">September 15, 2026</div>
       <h3 style="font:500 19px/1.32 'Montserrat',sans-serif;color:#1F3E6E;margin:0 0 14px">Hestia and ClearBid Global Markets Announce Strategic Partnership</h3>
@@ -388,12 +407,6 @@ a:hover{color:#27842F}
       <div style="font:300 11px/1 'Inter',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#6B6F79;margin-bottom:18px">August 18, 2026</div>
       <h3 style="font:500 19px/1.32 'Montserrat',sans-serif;color:#1F3E6E;margin:0 0 14px">HLPS and CBGM Strategic Partnership in UK</h3>
       <p style="font:300 13.5px/1.65 'Inter',sans-serif;color:#5E6169;margin:0 0 20px">A partnership bringing together institutional capital markets expertise, new-build housing and HLPS's myLadder resident proposition, working towards an inaugural UK bond issuance.</p>
-      <span style="font:300 12.5px/1 'Inter',sans-serif;color:#27842F">Read the release</span>
-    </a>
-    <a data-reveal="" href="press.html#bsl" style="border:1px solid #DDE4EC;border-radius:10px;padding:30px 28px 32px;display:block" style-hover="border-color:#38B34B;color:#1F3E6E">
-      <div style="font:300 11px/1 'Inter',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#6B6F79;margin-bottom:18px">June 3, 2026</div>
-      <h3 style="font:500 19px/1.32 'Montserrat',sans-serif;color:#1F3E6E;margin:0 0 14px">CBGM and BSL Advancing Capital Markets in Ghana</h3>
-      <p style="font:300 13.5px/1.65 'Inter',sans-serif;color:#5E6169;margin:0 0 20px">A strategic partnership with Bullion Securities Limited combining digital bond market infrastructure with local market expertise across Ghana's capital markets.</p>
       <span style="font:300 12.5px/1 'Inter',sans-serif;color:#27842F">Read the release</span>
     </a>
   
