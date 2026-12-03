@@ -179,9 +179,9 @@ a:hover{color:#27842F}
     <div style="border:1px solid rgba(255,255,255,.16);border-radius:12px;background:rgba(255,255,255,.03);padding:38px 40px 30px">
       <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px">
         <span style="font:500 15px/1 'Montserrat',sans-serif;color:#fff">Bid book, sorted by the rate investors will accept</span>
-        <span style="font:300 10.5px/1 'Inter',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.55)">Illustrative · $250m offered</span>
+        <span style="font:300 10.5px/1 'Inter',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.55)">Illustrative · $250m at reset</span>
       </div>
-      <p style="font:300 13.5px/1.6 'Inter',sans-serif;color:rgba(255,255,255,.6);margin:0 0 28px;max-width:720px">The book fills from the lowest rate upward until the issue is covered. The last accepted rate becomes the clearing rate, bids above it are not filled, and every fill prices at the clearing rate.</p>
+      <p style="font:300 13.5px/1.6 'Inter',sans-serif;color:rgba(255,255,255,.6);margin:0 0 28px;max-width:720px">The book fills from the lowest rate upward until the full amount is covered. The last accepted rate becomes the clearing rate, bids above it are not filled, and every fill prices at the clearing rate.</p>
       <div style="display:flex;align-items:flex-end;gap:16px;height:280px">
         <sc-for list="{{ bigBars }}" as="b" hint-placeholder-count="9">
           <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%;gap:11px">
@@ -193,7 +193,7 @@ a:hover{color:#27842F}
         </sc-for>
       </div>
       <div style="display:flex;align-items:center;gap:14px;margin-top:22px">
-        <span style="font:300 10px/1 'Inter',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.55);white-space:nowrap">Lower rate, better for the issuer</span>
+        <span style="font:300 10px/1 'Inter',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.55);white-space:nowrap">Lower rate</span>
         <span style="flex:1;height:1px;background:linear-gradient(90deg,rgba(56,179,75,.75),rgba(255,255,255,.12))"></span>
         <span style="font:300 10px/1 'Inter',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.55);white-space:nowrap">Higher rate</span>
       </div>
@@ -208,7 +208,7 @@ a:hover{color:#27842F}
     </div>
 
     <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:44px;border-top:1px solid rgba(255,255,255,.18)">
-      <div style="padding:26px 28px 0 0;border-right:1px solid rgba(255,255,255,.18)"><div style="font:500 12px/1 'Montserrat',sans-serif;color:#38B34B;letter-spacing:.06em;margin-bottom:14px">01</div><h3 style="font:500 16px/1.35 'Montserrat',sans-serif;color:#fff;margin:0 0 8px">Auction opens</h3><p style="font:300 13.5px/1.6 'Inter',sans-serif;color:rgba(255,255,255,.62);margin:0">Published terms, a defined window, disclosed to every participant at once.</p></div>
+      <div style="padding:26px 28px 0 0;border-right:1px solid rgba(255,255,255,.18)"><div style="font:500 12px/1 'Montserrat',sans-serif;color:#38B34B;letter-spacing:.06em;margin-bottom:14px">01</div><h3 style="font:500 16px/1.35 'Montserrat',sans-serif;color:#fff;margin:0 0 8px">Window opens</h3><p style="font:300 13.5px/1.6 'Inter',sans-serif;color:rgba(255,255,255,.62);margin:0">A defined auction window, disclosed to every participant at once.</p></div>
       <div style="padding:26px 28px 0;border-right:1px solid rgba(255,255,255,.18)"><div style="font:500 12px/1 'Montserrat',sans-serif;color:#38B34B;letter-spacing:.06em;margin-bottom:14px">02</div><h3 style="font:500 16px/1.35 'Montserrat',sans-serif;color:#fff;margin:0 0 8px">Bids compete</h3><p style="font:300 13.5px/1.6 'Inter',sans-serif;color:rgba(255,255,255,.62);margin:0">Participants submit and revise into one book rather than a bilateral call.</p></div>
       <div style="padding:26px 28px 0;border-right:1px solid rgba(255,255,255,.18)"><div style="font:500 12px/1 'Montserrat',sans-serif;color:#38B34B;letter-spacing:.06em;margin-bottom:14px">03</div><h3 style="font:500 16px/1.35 'Montserrat',sans-serif;color:#fff;margin:0 0 8px">The book clears</h3><p style="font:300 13.5px/1.6 'Inter',sans-serif;color:rgba(255,255,255,.62);margin:0">The price is what the bids establish, not what the process assumes.</p></div>
       <div style="padding:26px 0 0 28px"><div style="font:500 12px/1 'Montserrat',sans-serif;color:#38B34B;letter-spacing:.06em;margin-bottom:14px">04</div><h3 style="font:500 16px/1.35 'Montserrat',sans-serif;color:#fff;margin:0 0 8px">Results published</h3><p style="font:300 13.5px/1.6 'Inter',sans-serif;color:rgba(255,255,255,.62);margin:0">Fills and the audit trail go back to participants with the record intact.</p></div>
@@ -335,15 +335,15 @@ a:hover{color:#27842F}
 
 <section data-screen-label="Lifecycle" style="max-width:1240px;margin:0 auto;padding:100px 40px 92px">
   <p data-reveal="" style="font:300 10.5px/1 'Inter',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#6B6F79;margin:0 0 20px">Transaction lifecycle</p>
-  <h2 data-reveal="" style="font:500 40px/1.18 'Montserrat',sans-serif;letter-spacing:-.025em;color:#1F3E6E;margin:0 0 52px;max-width:620px">One continuous flow, from setup to secondary</h2>
+  <h2 data-reveal="" style="font:500 40px/1.18 'Montserrat',sans-serif;letter-spacing:-.025em;color:#1F3E6E;margin:0 0 52px;max-width:620px">One continuous flow, across the life of a security</h2>
   <div data-reveal="" style="position:relative">
     <div style="position:absolute;left:0;right:0;top:9px;height:1px;background:#DDE4EC"></div>
     <div style="position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:32px">
       <div><span style="display:block;width:19px;height:19px;border-radius:50%;background:#fff;border:1.5px solid #38B34B;margin-bottom:24px"></span><h3 style="font:500 16px/1.35 'Montserrat',sans-serif;color:#1F3E6E;margin:0 0 10px">Document repository</h3><p style="font:300 13.5px/1.65 'Inter',sans-serif;color:#6C7280;margin:0">Parties, documents and timelines visible in one place, with transactions led by regulated local partners.</p></div>
-      <div><span style="display:block;width:19px;height:19px;border-radius:50%;background:#fff;border:1.5px solid #38B34B;margin-bottom:24px"></span><h3 style="font:500 16px/1.35 'Montserrat',sans-serif;color:#1F3E6E;margin:0 0 10px">Issuance setup</h3><p style="font:300 13.5px/1.65 'Inter',sans-serif;color:#6C7280;margin:0">Terms published, participants onboarded, the auction window disclosed.</p></div>
-      <div><span style="display:block;width:19px;height:19px;border-radius:50%;background:#38B34B;border:1.5px solid #38B34B;margin-bottom:24px"></span><h3 style="font:500 16px/1.35 'Montserrat',sans-serif;color:#1F3E6E;margin:0 0 10px">Digital Dutch Auction</h3><p style="font:300 13.5px/1.65 'Inter',sans-serif;color:#6C7280;margin:0">Competitive bids compete in a single book and the clearing price is established.</p></div>
+      <div><span style="display:block;width:19px;height:19px;border-radius:50%;background:#fff;border:1.5px solid #38B34B;margin-bottom:24px"></span><h3 style="font:500 16px/1.35 'Montserrat',sans-serif;color:#1F3E6E;margin:0 0 10px">Onboarding</h3><p style="font:300 13.5px/1.65 'Inter',sans-serif;color:#6C7280;margin:0">Securities and participants set up on the platform, with terms and reset schedules visible to every party.</p></div>
+      <div><span style="display:block;width:19px;height:19px;border-radius:50%;background:#38B34B;border:1.5px solid #38B34B;margin-bottom:24px"></span><h3 style="font:500 16px/1.35 'Montserrat',sans-serif;color:#1F3E6E;margin:0 0 10px">Digital Dutch Auction</h3><p style="font:300 13.5px/1.65 'Inter',sans-serif;color:#6C7280;margin:0">At each reset or trading window, bids compete in a single book and the clearing price is established.</p></div>
       <div><span style="display:block;width:19px;height:19px;border-radius:50%;background:#fff;border:1.5px solid #38B34B;margin-bottom:24px"></span><h3 style="font:500 16px/1.35 'Montserrat',sans-serif;color:#1F3E6E;margin:0 0 10px">Settlement</h3><p style="font:300 13.5px/1.65 'Inter',sans-serif;color:#6C7280;margin:0">Results published with the audit trail, settlement through partner infrastructure.</p></div>
-      <div><span style="display:block;width:19px;height:19px;border-radius:50%;background:#fff;border:1.5px solid #38B34B;margin-bottom:24px"></span><h3 style="font:500 16px/1.35 'Montserrat',sans-serif;color:#1F3E6E;margin:0 0 10px">Lifecycle</h3><p style="font:300 13.5px/1.65 'Inter',sans-serif;color:#6C7280;margin:0">Resets, remarketing and secondary trading once the security is live.</p></div>
+      <div><span style="display:block;width:19px;height:19px;border-radius:50%;background:#fff;border:1.5px solid #38B34B;margin-bottom:24px"></span><h3 style="font:500 16px/1.35 'Montserrat',sans-serif;color:#1F3E6E;margin:0 0 10px">Lifecycle</h3><p style="font:300 13.5px/1.65 'Inter',sans-serif;color:#6C7280;margin:0">Recurring resets, remarketing and ongoing trading for as long as the security is live.</p></div>
     </div>
   </div>
 </section>
@@ -484,7 +484,7 @@ a:hover{color:#27842F}
       <div style="display:flex;flex-direction:column;gap:11px;font:300 13px/1 'Inter',sans-serif">
         <a href="press.html" style="color:rgba(255,255,255,.78)" style-hover="color:#7FD18C">Press</a>
         <a href="contact.html" style="color:rgba(255,255,255,.78)" style-hover="color:#7FD18C">Contact</a>
-        <a href="#" style="color:rgba(255,255,255,.78)" style-hover="color:#7FD18C">LinkedIn</a>
+        <a href="https://www.linkedin.com/company/cbgm-clearbid-global-markets/" style="color:rgba(255,255,255,.78)" style-hover="color:#7FD18C">LinkedIn</a>
       </div>
     </div>
     <div>
@@ -678,7 +678,7 @@ class Component extends DCLogic {
     return {
       bars, resolved,
       clearRate: rates[clearIdx].toFixed(2) + '%',
-      covered: '$' + cums[clearIdx] + 'm bid against $' + offered + 'm offered'
+      covered: '$' + cums[clearIdx] + 'm bid against $' + offered + 'm at reset'
     };
   }
 
